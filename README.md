@@ -5,7 +5,13 @@ Cali, Colombia · [LinkedIn](https://www.linkedin.com/in/ingrid-valentina-sanche
 
 I’m a biomedical engineer with a postgraduate specialization in artificial intelligence. I work with Python to build systems that turn images and documents into structured data. I’m particularly interested in what happens between a model prediction and the result a person actually uses.
 
-## Featured technical note
+## Featured OCR project
+
+### [Reading synthetic inventory labels with Python](https://github.com/ingrid183/synthetic-label-ocr)
+
+I compared three OCR methods on clean and degraded images. A recurring confusion between 6 and 5 led me to test grayscale alignment. The repository includes the image generator, unit tests, per-character metrics and exact-match results across three seeds.
+
+## Related technical note
 
 ### [Eight correct OCR readings, seven usable records](https://github.com/ingrid183/ingrid183/blob/main/ocr-evaluation.md)
 
